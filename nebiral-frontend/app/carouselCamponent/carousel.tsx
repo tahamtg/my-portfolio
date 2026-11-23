@@ -60,7 +60,7 @@ export default function ProjectCarousel({type}:CarouselType) {
     },
     {
       id: 6,
-      image: "",
+      image: "/images/orijinal-fam-logoM-W.png",
       url: "https://orginalfam.ir/",
       title: "ORIGINALFAM.IR",
       category: "طراحی وب سایت ",
@@ -86,7 +86,7 @@ export default function ProjectCarousel({type}:CarouselType) {
      {
       id: 9,
       image: "",
-      url: "https://tahagharaei.com/",
+      url: "https://nebiralbot.ir/",
       title: "taha protofolio",
       category: "توسعه وب",
       description: "طراحی یک فضای مینیمال برای معرفی پروژه ها و نمایش نمونه‌کارها.",
@@ -133,7 +133,7 @@ export default function ProjectCarousel({type}:CarouselType) {
     },
     {
       id: 5,
-      title: "AI Engineering",
+      title: "GIT",
       category: "GIT & GITHUB",
       level: "Junior",
       description: "آشنایی با مدل‌های زبانی بزرگ، طراحی سیستم‌های RAG و توسعه راهکارهای مبتنی بر هوش مصنوعی.",

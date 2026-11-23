@@ -107,7 +107,7 @@ export default function Page() {
       >
         <section className="about-image">
           <Image
-            src="/images/car2.jpg"
+            src="/images/TECH.jpg"
             alt="Project preview"
             width={800}
             height={1000}
