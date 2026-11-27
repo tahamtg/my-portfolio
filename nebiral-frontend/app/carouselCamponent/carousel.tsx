@@ -61,7 +61,7 @@ export default function ProjectCarousel({type}:CarouselType) {
     {
       id: 6,
       image: "/images/orijinal-fam-logoM-W.png",
-      url: "https://orginalfam.ir/",
+      url: "https://originalfam.ir/",
       title: "ORIGINALFAM.IR",
       category: "طراحی وب سایت ",
       description: "یک پروژه با تمرکز بر ارائه خدمات و ایجاد تجربه کاربری مناسب.",
@@ -90,6 +90,15 @@ export default function ProjectCarousel({type}:CarouselType) {
       title: "taha protofolio",
       category: "توسعه وب",
       description: "طراحی یک فضای مینیمال برای معرفی پروژه ها و نمایش نمونه‌کارها.",
+    },
+
+       {
+      id: 10,
+      image: "",
+      url: "https://dr-sajadnemati.ir/",
+      title: "DR-SAJADNEMATI.IR",
+      category: "طراحی سایت",
+      description: "طراحی وب‌سایت تخصصی با ساختار مناسب معرفی خدمات پزشکی.",
     },
 
   ];
