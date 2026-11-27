@@ -37,7 +37,7 @@ export default function ProjectCarousel({type}:CarouselType) {
     {
       id: 3,
       image: "",
-      url: "https://set-clocl.com/",
+      url: "https://set-clock.com/",
       title: "SET-CLOCK.COM",
       category: "طراحی سایت شرکتی",
       description: "معرفی خدمات و محصولات در قالب یک وب‌سایت شرکتی و کاتالوگی.",
